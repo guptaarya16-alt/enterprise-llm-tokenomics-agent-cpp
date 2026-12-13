@@ -1,0 +1,7 @@
+team_id,name,cost_center,monthly_budget_usd,rate_limit_rpm
+TEAM-01,Customer Support,CC-4100,8000,600
+TEAM-02,Sales Copilot,CC-4200,3500,300
+TEAM-03,Engineering Assistants,CC-4300,12000,900
+TEAM-04,Data Science,CC-4400,4000,300
+TEAM-05,Marketing Content,CC-4500,2600,120
+TEAM-06,Legal Review,CC-4600,2500,60

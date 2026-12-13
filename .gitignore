@@ -1,0 +1,32 @@
+# CMake build trees (presets write to build/<preset>)
+build*/
+out/
+CMakeUserPresets.json
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+
+# Secrets: never commit real keys
+.env
+.env.*
+!.env.example
+
+# Files written by approved agent actions
+outbox/
+
+# Editors, IDEs and operating systems
+.vscode/
+.idea/
+.vs/
+.cache/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+app_id,team_id,name,model_id,min_quality_tier,cache_eligible
+APP-11,TEAM-01,support-chat,nova-pro,3,true
+APP-12,TEAM-01,ticket-summarizer,atlas-mini,1,false
+APP-21,TEAM-02,email-drafter,atlas-large,1,false
+APP-22,TEAM-02,deal-research,nova-pro,3,false
+APP-31,TEAM-03,code-review-bot,nova-pro,3,true
+APP-32,TEAM-03,docs-qa,atlas-mini,2,true
+APP-41,TEAM-04,notebook-helper,atlas-mini,2,false
+APP-42,TEAM-04,sql-explainer,nova-lite,1,false
+APP-51,TEAM-05,campaign-writer,nova-pro,3,true
+APP-52,TEAM-05,social-snippets,nova-lite,1,false
+APP-61,TEAM-06,contract-review,nova-pro,3,true

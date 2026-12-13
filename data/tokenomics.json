@@ -1,0 +1,11 @@
+{
+  "organization": "Acme Corp",
+  "as_of": "2026-12-14",
+  "month_start": "2026-12-01",
+  "days_in_month": 31,
+  "anomaly_window_days": 7,
+  "anomaly_robust_z": 3.5,
+  "budget_warning_ratio": 0.90,
+  "max_increase_ratio": 0.50,
+  "target_cache_ratio": 0.50
+}

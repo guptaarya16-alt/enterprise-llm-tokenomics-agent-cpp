@@ -1,0 +1,5 @@
+model_id,provider,input_usd_per_1m,cached_input_usd_per_1m,output_usd_per_1m,quality_tier,context_window
+atlas-large,Atlas Labs,5.00,0.50,15.00,3,200000
+nova-pro,Nova AI,3.00,0.30,12.00,3,200000
+atlas-mini,Atlas Labs,0.40,0.10,1.60,2,128000
+nova-lite,Nova AI,0.15,0.04,0.60,1,128000
